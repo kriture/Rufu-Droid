@@ -27,8 +27,9 @@ jobs:
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
-      - name: Upload APK artifact
+      - name: Upload APK artifact9i
         uses: actions/upload-artifact@v4
         with:
-          name: rufus-android-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+        
+      - name: rufus-android-debug-apk
+        path: app/build/outputs/apk/debug/app-debug.apk
